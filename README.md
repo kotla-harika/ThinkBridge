@@ -56,3 +56,6 @@ The app creates `thinkbridge.db` automatically in the project folder. It stores 
 - Store rubric dimension scores separately and chart changes across repeated exercises.
 - Add challenge versioning, exportable reports and accessibility testing.
 - Conduct usability testing with coaches and learners.
+  ##  ## Demo Video
+
+[Watch ThinkBridge Project Demo](https://drive.google.com/file/d/1kK8Z976sN5G_rOQ-mfwjwNDULLtzv9we/view?usp=sharing)
